@@ -2,3 +2,4 @@ UnderTests is a project for developing API tests, first for the McGill Portal Pr
 
 * [Setup Checklist](SetupChecklist.md)
 * [Testing Environment](TestingEnvironment.md)
+* [SoVAPI Endpoints](SoVAPIEndpoints.md)
